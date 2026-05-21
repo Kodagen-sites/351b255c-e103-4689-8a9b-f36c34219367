@@ -1,0 +1,31 @@
+{
+  "bucket": "site-assets",
+  "projectId": "maison-beurre",
+  "ref": "",
+  "images": {
+    "hero-still": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=2400&q=85",
+    "hero-still-mobile": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=85",
+    "service-patisserie": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1400&q=85",
+    "service-viennoiserie": "https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=1400&q=85",
+    "service-custom": "https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=1400&q=85",
+    "service-breads": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1400&q=85",
+    "section-valueprop": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1600&q=85",
+    "section-founder": "https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=1600&q=85",
+    "section-cta": "https://images.unsplash.com/photo-1568376794508-ae52c6ab3929?auto=format&fit=crop&w=2000&q=85",
+    "section-process": "https://images.unsplash.com/photo-1568827999250-3f6afff96e66?auto=format&fit=crop&w=1600&q=85",
+    "founder-portrait": "https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=1200&q=85",
+    "product-croissant": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=85",
+    "product-painchoc": "https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=800&q=85",
+    "product-tarte": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85",
+    "product-macarons": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=800&q=85",
+    "product-parisbrest": "https://images.unsplash.com/photo-1612809076520-d4d72d80a4d0?auto=format&fit=crop&w=800&q=85",
+    "product-loaf": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=85",
+    "gallery-1": "https://images.unsplash.com/photo-1568827999250-3f6afff96e66?auto=format&fit=crop&w=1200&q=85",
+    "gallery-2": "https://images.unsplash.com/photo-1612809076520-d4d72d80a4d0?auto=format&fit=crop&w=1200&q=85",
+    "gallery-3": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=1200&q=85",
+    "gallery-4": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1200&q=85"
+  },
+  "videos": {},
+  "frames": {},
+  "updatedAt": "2026-05-21T00:00:00.000Z"
+}

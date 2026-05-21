@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* S3 — Soft Pastel Wellness, terracotta-cream variant
+     A warm, artisanal French pâtisserie palette. */
+  --bg: #f4ece1;               /* warm linen base */
+  --parchment: #f7ece0;        /* parchment paper */
+  --cream: #fcf5ea;            /* fresh cream */
+  --peach: #f0c8a1;            /* warm peach */
+  --butter: #e8b87a;           /* salted butter */
+  --flax: #c89767;             /* flax / wheat */
+  --terracotta: #b16b3f;       /* terracotta tile */
+  --bark: #6b4a32;             /* dark bark */
+  --stone: #3d2c1f;            /* roasted stone */
+  --chocolate: #2a1e15;        /* dark chocolate */
+
+  /* Section background tones — rule 33.1 (≥4 distinct bg tones) */
+  --bg-primary: #f4ece1;       /* warm linen */
+  --bg-secondary: #ebd9c2;     /* baked clay */
+  --bg-tertiary: #2a1e15;      /* dark chocolate */
+  --bg-accent: #fcf5ea;        /* fresh cream */
+}
+
+@layer base {
+  html, body {
+    background-color: var(--bg);
+    color: var(--stone);
+    font-family: var(--font-body), "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--terracotta);
+    color: var(--cream);
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-display), "Cormorant Garamond", Georgia, serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    color: var(--stone);
+  }
+}
+
+@layer components {
+  .section-pad {
+    padding-block: clamp(48px, 6vw, 96px);
+  }
+  .container-tight {
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: clamp(20px, 4vw, 48px);
+  }
+  .container-narrow {
+    max-width: 920px;
+    margin-inline: auto;
+    padding-inline: clamp(20px, 4vw, 48px);
+  }
+  .eyebrow {
+    font-family: var(--font-body);
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    font-weight: 500;
+  }
+  .display-hero {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -0.025em;
+    font-size: clamp(56px, 11vw, 156px);
+  }
+  .display-section {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.0;
+    letter-spacing: -0.02em;
+    font-size: clamp(40px, 7vw, 88px);
+  }
+  .copy-lead {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: clamp(22px, 2.4vw, 32px);
+    line-height: 1.35;
+    color: var(--bark);
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 32px;
+    background: var(--stone);
+    color: var(--cream);
+    font-size: 12px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    border-radius: 999px;
+    transition: background 0.3s, transform 0.2s;
+  }
+  .btn-primary:hover {
+    background: var(--terracotta);
+  }
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    color: var(--stone);
+    border: 1px solid var(--stone);
+    font-size: 12px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    border-radius: 999px;
+    transition: all 0.3s;
+  }
+  .btn-ghost:hover {
+    background: var(--stone);
+    color: var(--cream);
+  }
+}
+
+/* Custom utilities */
+.text-balance { text-wrap: balance; }
+.bg-grain {
+  background-image: radial-gradient(ellipse at center, transparent 50%, rgba(58,46,38,0.08) 100%);
+}
+
+/* Smooth scroll, but respect reduced-motion */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
